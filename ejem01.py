@@ -1,0 +1,5 @@
+nombre = input("Ingrese su nombre:")
+edad = input("ingrese su edad: ")
+peso = input("ingrese su peso: ")
+print("Bienvenido",nombre,"al curso de Python")
+print ("Mi nombre es", nombre, "y mi edad es de ", edad, "años y peso",peso,"kg")
